@@ -369,3 +369,92 @@ Verified capabilities include:
 - JavaScript task-runner registration
 
 **Next:** Stage 3 — Google Sheets integration for synthetic HavenBridge incident records.
+
+---
+
+## Phase 2 Documentation Milestone Update
+
+This section updates the earlier implementation status.
+
+### Stage Documentation
+
+| Stage | Documentation |
+|---|---|
+| 03 | [Google Sheets Integration](03-google-sheets-integration.md) |
+| 04 | [Authentication and Security](04-authentication-and-security.md) |
+| 05 | [Ollama Integration](05-ollama-integration.md) |
+| 06 | [AI Report Generation](06-ai-report-generation.md) |
+| 07 | [AI Report Validation](07-ai-report-validation.md) |
+| 08 | [Workflow Backup and Sanitization](08-workflow-backup-and-sanitization.md) |
+
+### Verified Historical Milestones
+
+- Self-hosted n8n deployment and persistence.
+- Google service account authentication.
+- Retrieval of four spreadsheet incident records.
+- Filtering of three Open incidents.
+- Duplicate-prevention test against existing records.
+- Local Ollama connectivity and Qwen inference.
+- AI incident report generation.
+- Automated report validation and conditional routing.
+- Workflow backup and structural sanitization validation.
+
+These are historical milestone results, not a declaration
+of current operational readiness.
+
+### Remaining Phase 2 Implementation
+
+1. Revalidate infrastructure and credential connectivity.
+2. Introduce controlled dynamic Kubernetes namespace support.
+3. Align AI prompts with validator requirements.
+4. Implement bounded AI report self-correction.
+5. Implement human review and explicit approval.
+6. Implement approved email report delivery.
+7. Integrate incident ingestion with report generation.
+8. Perform end-to-end testing.
+
+### Long-Term AI and Agentic AI Roadmap
+
+Phase 1 established the AI incident reporting concept
+using Zapier.
+
+Phase 2 develops a locally hosted, controlled AI reporting
+workflow using n8n, Ollama and Qwen.
+
+Future development will introduce live Prometheus and
+Alertmanager integration.
+
+The core HavenBridge platform still requires frontend
+development, FastAPI integration and final validation.
+
+After core platform completion, the project will introduce
+a dedicated read-only Kubernetes Operations Agent.
+
+The agent will progressively support:
+
+- Kubernetes workload, event and log inspection.
+- Runbook retrieval and knowledge assistance.
+- Prometheus metrics analysis.
+- Scheduled cluster health summaries.
+- Approved tool calling and potential MCP integration.
+- Evidence-based investigation and recommendations.
+- Optional local model evaluation and serving.
+
+The intended agentic investigation cycle is:
+
+Plan -> Act -> Observe -> Reason -> Repeat.
+
+Agent actions will initially be restricted to authorized
+read-only diagnostic tools.
+
+No autonomous infrastructure remediation is authorized.
+Any future remediation capability requires separate
+security design, explicit human approval and audit logging.
+
+### Documentation Approach
+
+Build -> Test -> Validate -> Document -> Commit -> Move on.
+
+Documentation will focus on significant implementation
+milestones, security decisions, troubleshooting lessons
+and reproducible validation evidence.
